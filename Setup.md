@@ -1,0 +1,1 @@
+To import the library, use a `script` tag in the HTML.
